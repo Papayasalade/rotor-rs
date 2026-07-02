@@ -1,5 +1,9 @@
 # rotor-rs
 
+[![crates.io](https://img.shields.io/crates/v/rotor-rs.svg)](https://crates.io/crates/rotor-rs)
+[![docs.rs](https://docs.rs/rotor-rs/badge.svg)](https://docs.rs/rotor-rs)
+
+
 A branchless, dependency-free, scalar-generic Rust port of [RotorPy]'s
 single-vehicle quadrotor dynamics. ~1300x faster than the Python original at
 matched integration accuracy, zero runtime dependencies, and it compiles
