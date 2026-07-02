@@ -1,0 +1,21 @@
+[package]
+name = "rotor-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Branchless, scalar-generic Rust port of RotorPy's single-vehicle quadrotor dynamics — golden-tested against the Python original, zero runtime dependencies, WASM-friendly"
+license = "MIT"
+repository = "https://github.com/Papayasalade/rotor-rs"
+readme = "README.md"
+keywords = ["quadrotor", "drone", "simulation", "robotics", "dynamics"]
+categories = ["simulation", "science::robotics", "aerospace"]
+
+# Zero runtime dependencies: all linear algebra is hand-rolled, the kernel is
+# generic over a `Scalar` trait. serde/serde_json are dev-only (golden fixtures).
+[dependencies]
+
+[dev-dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[features]
+default = []
